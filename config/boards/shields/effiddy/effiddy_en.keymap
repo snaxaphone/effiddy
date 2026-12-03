@@ -33,7 +33,7 @@
             bindings = <
         &kp F1  &kp F2        &kp F3            &kp F4           &kp F5       &kp F6           &kp F7           &kp F8       &kp F9     &kp F10
         &kp C   &kp C_VOL_DN  &kp C        &kp C_VOLUME_UP  &none        &kp HOME         &kp PG_UP        &kp PG_DN    &kp END    &kp C
-&kp C  &kp C   &kp C    &kp C  &kp C       &kp C        &kp LEFT         &kp DOWN         &kp UP       &kp RIGHT  &kp C    &studio_unlock
+&kp C  &kp C   &kp C    &kp C  &kp UP       &kp C        &kp LEFT         &kp DOWN         &kp UP       &kp RIGHT  &kp C    &studio_unlock
 &kp C  &kp C   &kp C         &kp C        &kp K_FORWARD    &lt 3 0      &kp PRINTSCREEN  &kp LC(LS(TAB))  &kp LC(TAB)  &kp C      &kp C    &trans
                               &none             &none            &none        &none            &none            &none
             >;
