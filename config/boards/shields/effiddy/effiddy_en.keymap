@@ -12,10 +12,10 @@
         main {
             bindings = <
              &kp N1      &kp N2  &kp N3    &kp N4     &kp N5              &kp N6          &kp N7       &kp N8     &kp N9   &kp N0
-             &kp Q       &kp W   &kp E     &kp R      &kp T               &kp Y           &kp U        &kp I      &kp O    &kp P
-&kp LC(BSPC)   &kp A       &kp S   &kp D     &kp F      &kp G               &kp H           &kp J        &kp K      &kp L    &kp SEMI        &mt RSHIFT SQT
-&kp LCTRL    &mt LALT Z  &kp X   &kp C     &kp V      &kp B               &kp N           &kp M        &kp COMMA  &kp DOT  &mt RALT SLASH  &kp RCTRL
-                                 &kp LGUI  &lt 1 RET  &kp SPACE       &kp RSHIFT  &lt 2 SPACE  &kp RGUI
+             &kp Q       &kp W   &kp F     &kp P      &kp G               &kp J           &kp L        &kp U      &kp Y    &kp SEMI
+&kp LC(BSPC)   &kp A       &kp R   &kp S     &kp T      &kp D               &kp H           &kp N        &kp E      &kp I    &kp O        &mt RSHIFT SQT
+&kp BSPC    &mt LALT Z  &kp X   &kp C     &kp V      &kp B               &kp K           &kp M        &kp COMMA  &kp DOT  &mt RALT SLASH  &kp RCTRL
+                                 &kp LGUI  &kp SPACE  &kp SPACE       &kp RSHIFT  &kp RSHIFT  &kp RGUI
             >;
         };
 
