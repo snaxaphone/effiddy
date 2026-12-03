@@ -2,8 +2,8 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 
-&lt { tapping-term-ms = <100>; };
-&mt { tapping-term-ms = <100>; };
+&lt { tapping-term-ms = <120>; };
+&mt { tapping-term-ms = <120>; };
 
 / {
     keymap {
@@ -14,7 +14,7 @@
              &kp N1      &kp N2  &kp N3    &kp N4     &kp N5              &kp N6          &kp N7       &kp N8     &kp N9   &kp N0
              &kp Q       &kp W   &kp F     &kp P      &kp G               &kp J           &kp L        &kp U      &kp Y    &kp SEMI
 &mt TAB LC(BSPC)   &kp A       &kp R   &kp S     &kp T      &kp D               &kp H           &kp N        &kp E      &kp I    &kp O        &mt RSHIFT SQT
-&kp BSPC    &mt LALT Z  &kp X   &kp C     &kp V      &kp B               &kp K           &kp M        &kp COMMA  &kp DOT  &mt RALT SLASH  &kp RCTRL
+&kp BSPC    &kp Z  &kp X   &kp C     &kp V      &kp B               &kp K           &kp M        &kp COMMA  &kp DOT  &mt RALT SLASH  &kp RCTRL
                                  &kp LGUI  &kp SPACE  &kp SPACE       &kp RCTRL  &kp RSHIFT  &mo 2
             >;
         };
@@ -32,9 +32,9 @@
         sys {
             bindings = <
         &kp F1  &kp F2        &kp F3            &kp F4           &kp F5       &kp F6           &kp F7           &kp F8       &kp F9     &kp F10
-        &none   &kp C_VOL_DN  &kp K_MUTE        &kp C_VOLUME_UP  &none        &kp HOME         &kp PG_UP        &kp PG_DN    &kp END    &none
-&trans  &none   &kp K_PREV    &kp K_PLAY_PAUSE  &kp K_NEXT       &none        &kp LEFT         &kp DOWN         &kp UP       &kp RIGHT  &none    &studio_unlock
-&trans  &none   &none         &kp K_BACK        &kp K_FORWARD    &lt 3 0      &kp PRINTSCREEN  &kp LC(LS(TAB))  &kp LC(TAB)  &none      &none    &trans
+        &kp C   &kp C_VOL_DN  &kp C        &kp C_VOLUME_UP  &none        &kp HOME         &kp PG_UP        &kp PG_DN    &kp END    &kp C
+&kp C  &kp C   &kp C    &kp C  &kp C       &kp C        &kp LEFT         &kp DOWN         &kp UP       &kp RIGHT  &kp C    &studio_unlock
+&kp C  &kp C   &kp C         &kp C        &kp K_FORWARD    &lt 3 0      &kp PRINTSCREEN  &kp LC(LS(TAB))  &kp LC(TAB)  &kp C      &kp C    &trans
                               &none             &none            &none        &none            &none            &none
             >;
         };
