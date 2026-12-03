@@ -2,8 +2,8 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 
-&lt { tapping-term-ms = <150>; };
-&mt { tapping-term-ms = <150>; };
+&lt { tapping-term-ms = <100>; };
+&mt { tapping-term-ms = <100>; };
 
 / {
     keymap {
@@ -13,9 +13,9 @@
             bindings = <
              &kp N1      &kp N2  &kp N3    &kp N4     &kp N5              &kp N6          &kp N7       &kp N8     &kp N9   &kp N0
              &kp Q       &kp W   &kp F     &kp P      &kp G               &kp J           &kp L        &kp U      &kp Y    &kp SEMI
-&kp LC(BSPC)   &kp A       &kp R   &kp S     &kp T      &kp D               &kp H           &kp N        &kp E      &kp I    &kp O        &mt RSHIFT SQT
+&mt TAB LC(BSPC)   &kp A       &kp R   &kp S     &kp T      &kp D               &kp H           &kp N        &kp E      &kp I    &kp O        &mt RSHIFT SQT
 &kp BSPC    &mt LALT Z  &kp X   &kp C     &kp V      &kp B               &kp K           &kp M        &kp COMMA  &kp DOT  &mt RALT SLASH  &kp RCTRL
-                                 &kp C  &kp SPACE  &kp SPACE       &kp RSHIFT  &kp RSHIFT  &mo 2
+                                 &kp LGUI  &kp SPACE  &kp SPACE       &kp RCTRL  &kp RSHIFT  &mo 2
             >;
         };
 
@@ -45,7 +45,7 @@
        &none         &none         &none         &none         &none              &none  &none  &none  &none  &bt BT_CLR
 &none  &none         &none         &none         &none         &none              &none  &none  &none  &none  &none           &none
 &none  &none         &none         &none         &none         &none              &none  &none  &none  &none  &none           &none
-                                        &none         &none         &none              &none  &none  &none
+                                        &kp LA(TAB)         &none         &none              &none  &none  &none
             >;
         };
 
