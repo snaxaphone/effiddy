@@ -3,7 +3,7 @@
 #include <dt-bindings/zmk/bt.h>
 
 &lt { tapping-term-ms = <120>; };
-&mt { tapping-term-ms = <120>; };
+&mt { tapping-term-ms = <130>; };
 
 / {
     keymap {
